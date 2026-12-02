@@ -1,55 +1,45 @@
 # IP Blacklist Aggregator - Health Report
 
-**Date:** 2026-12-01T19:21:33.161306+00:00
-**Duration:** 189.28s
-**Successful:** 16/19
-**Fresh Fetches:** 16
-**Sources Using Cache:** 1
+**Date:** 2026-12-02T16:09:33.998064+00:00
+**Duration:** 7.55s
+**Successful:** 17/19
+**Fresh Fetches:** 17
+**Sources Using Cache:** 0
 
 ## Cache Usage
 
-Cache reuse is separated from a fresh successful fetch. Duration includes requests, retries, and waits.
-
-| Source | Reason | Cache Observed At (UTC) | Cache Age at Run Start | Fetch Duration |
-|--------|--------|-------------------------|------------------------|----------------|
-| SGB (Turkiye) | Fetch failed: ConnectTimeout: HTTPSConnectionPool(host='siberguvenlik.gov.tr', port=443): Max retries exceeded with url: /api/address/index?type=ip&amp;page=1&amp;per-page=9999 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host='siberguvenlik.gov.tr', port=443) at 0x79f43c4896d0&gt;, 'Connection to siberguve | 2026-11-30T01:26:32.826360+00:00 | 41h 55m 0s | 187.50s |
-
-## Failed Sources This Run
-
-| Source | Error | Cached |
-|--------|------|--------|
-| SGB (Turkiye) | ConnectTimeout: HTTPSConnectionPool(host='siberguvenlik.gov.tr', port=443): Max retries exceeded with url: /api/address/index?type=ip&amp;page=1&amp;per-page=9999 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host='siberguvenlik.gov.tr', port=443) at 0x79f43c4896d0&gt;, 'Connection to siberguvenlik.gov.tr timed out. (connect timeout=60)')) | 10,000 IPs from cache |
+No source used cached data in this run.
 
 ## Deduplication & Source Overlap
 
 | Metric | Value |
 |--------|-------|
-| Unique to single source | 54,358 |
-| Found in multiple sources | 42,381 |
+| Unique to single source | 49,766 |
+| Found in multiple sources | 44,676 |
 | Max source overlap | 8 |
-| Avg sources per IP | 1.77 |
+| Avg sources per IP | 1.84 |
 
 ### Per-Source Contribution
 
 | Source | Unique | Shared | Unique % |
 |--------|--------|--------|----------|
-| RTBH (Turkiye) | 23,133 | 20,567 | 52.9% |
-| Stamparm IPsum | 11,886 | 26,259 | 31.2% |
-| SGB (Turkiye) | 9,727 | 273 | 97.3% |
-| CINS Army | 6,785 | 8,215 | 45.2% |
-| Spamhaus DROP | 1,755 | 0 | 100.0% |
-| GreenSnow | 420 | 1,913 | 18.0% |
-| Tor Exit Nodes | 391 | 877 | 30.8% |
+| RTBH (Turkiye) | 21,533 | 21,859 | 49.6% |
+| Stamparm IPsum | 11,046 | 27,646 | 28.5% |
+| SGB (Turkiye) | 9,717 | 283 | 97.2% |
+| CINS Army | 4,693 | 10,307 | 31.3% |
+| Spamhaus DROP | 1,757 | 0 | 100.0% |
+| Tor Exit Nodes | 376 | 899 | 29.5% |
+| GreenSnow | 354 | 1,800 | 16.4% |
+| Blocklist.de (all) | 99 | 25,904 | 0.4% |
+| BinaryDefense | 94 | 734 | 11.4% |
 | Spamhaus DROPv6 | 90 | 0 | 100.0% |
-| Blocklist.de (all) | 84 | 24,593 | 0.3% |
-| BinaryDefense | 67 | 396 | 14.5% |
-| Emerging Threats | 13 | 573 | 2.2% |
-| Blocklist.de (strongips) | 6 | 274 | 2.1% |
-| Blocklist.de (ssh) | 1 | 4,463 | 0.0% |
-| Blocklist.de (mail) | 0 | 14,832 | 0.0% |
-| Blocklist.de (apache) | 0 | 9,945 | 0.0% |
-| Blocklist.de (bots) | 0 | 2,960 | 0.0% |
-| Blocklist.de (bruteforcelogin) | 0 | 1,050 | 0.0% |
+| Blocklist.de (strongips) | 5 | 276 | 1.8% |
+| Blocklist.de (bots) | 1 | 3,724 | 0.0% |
+| Emerging Threats | 1 | 576 | 0.2% |
+| Blocklist.de (ssh) | 0 | 4,188 | 0.0% |
+| Blocklist.de (mail) | 0 | 15,249 | 0.0% |
+| Blocklist.de (apache) | 0 | 9,847 | 0.0% |
+| Blocklist.de (bruteforcelogin) | 0 | 1,175 | 0.0% |
 | AbuseIPDB | 0 | 0 | N/A |
 | AlienVault OTX | 0 | 0 | N/A |
 
@@ -57,43 +47,39 @@ Cache reuse is separated from a fresh successful fetch. Duration includes reques
 
 | Pair | Shared IPs |
 |------|-----------|
-| Stamparm IPsum & RTBH (Turkiye) | 17,747 |
-| Blocklist.de (all) & Blocklist.de (mail) | 14,832 |
-| Blocklist.de (all) & Blocklist.de (apache) | 9,945 |
-| Blocklist.de (all) & Stamparm IPsum | 9,356 |
-| Blocklist.de (all) & RTBH (Turkiye) | 9,148 |
-| CINS Army & Stamparm IPsum | 7,798 |
+| Stamparm IPsum & RTBH (Turkiye) | 17,866 |
+| Blocklist.de (all) & Blocklist.de (mail) | 15,249 |
+| Blocklist.de (all) & RTBH (Turkiye) | 10,620 |
+| CINS Army & Stamparm IPsum | 9,908 |
+| Blocklist.de (all) & Blocklist.de (apache) | 9,847 |
+| Blocklist.de (all) & Stamparm IPsum | 9,718 |
 | Blocklist.de (mail) & Blocklist.de (apache) | 7,711 |
-| Blocklist.de (all) & Blocklist.de (ssh) | 4,456 |
-| Blocklist.de (mail) & RTBH (Turkiye) | 4,305 |
-| Blocklist.de (ssh) & Stamparm IPsum | 3,816 |
-
-## Consecutively Failing Sources
-
-| Source | Failures | Last Failure | Reason |
-|--------|----------|-------------|--------|
-| SGB (Turkiye) | 3 | 2026-12-01 | ConnectTimeout: HTTPSConnectionPool(host='siberguvenlik.gov.tr', port=443): Max retries exceeded with url: /api/address/index?type=ip&amp;page=1&amp;per-page=9999 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host='siberguvenlik.gov.tr', port=443) at 0x79f43c4896d0&gt;, 'Connection to siberguvenlik.gov.tr ti |
+| Blocklist.de (mail) & RTBH (Turkiye) | 4,566 |
+| Blocklist.de (all) & Blocklist.de (ssh) | 4,188 |
+| CINS Army & RTBH (Turkiye) | 4,172 |
 
 ## All Sources
 
 | Source | IPs | Status | Fetch Duration | Details |
 |--------|-----|--------|----------------|---------|
-| RTBH (Turkiye) | 43,700 | OK | 2.22s | Fresh fetch |
-| Stamparm IPsum | 38,145 | OK | 2.20s | Fresh fetch |
-| Blocklist.de (all) | 24,677 | OK | 1.40s | Fresh fetch |
-| CINS Army | 15,000 | OK | 0.90s | Fresh fetch |
-| Blocklist.de (mail) | 14,832 | OK | 1.27s | Fresh fetch |
-| SGB (Turkiye) | 10,000 | CACHED | 187.50s | Fetch failed: ConnectTimeout: HTTPSConnectionPool(host='siberguvenlik.gov.tr', port=443): Max retries exceeded with url: /api/address/index?type=ip&amp;page=1&amp;per-page=9999 (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host='siberguvenlik.gov.tr', port=443) at 0x79f43c4896d0&gt;, 'Connection to siberguve |
-| Blocklist.de (apache) | 9,945 | OK | 0.93s | Fresh fetch |
-| Blocklist.de (ssh) | 4,464 | OK | 0.36s | Fresh fetch |
-| Blocklist.de (bots) | 2,960 | OK | 0.22s | Fresh fetch |
-| GreenSnow | 2,333 | OK | 0.89s | Fresh fetch |
-| Spamhaus DROP | 1,755 | OK | 0.10s | Fresh fetch |
-| Tor Exit Nodes | 1,268 | OK | 0.64s | Fresh fetch |
-| Blocklist.de (bruteforcelogin) | 1,050 | OK | 0.44s | Fresh fetch |
-| Emerging Threats | 586 | OK | 0.33s | Fresh fetch |
-| BinaryDefense | 463 | OK | 0.69s | Fresh fetch |
-| Blocklist.de (strongips) | 280 | OK | 0.21s | Fresh fetch |
-| Spamhaus DROPv6 | 90 | OK | 0.13s | Fresh fetch |
-| AbuseIPDB | 0 | SKIPPED | 0.01s | API credentials not configured; fetch skipped |
+| RTBH (Turkiye) | 43,392 | OK | 2.76s | Fresh fetch |
+| Stamparm IPsum | 38,692 | OK | 1.05s | Fresh fetch |
+| Blocklist.de (all) | 26,003 | OK | 1.10s | Fresh fetch |
+| Blocklist.de (mail) | 15,249 | OK | 0.60s | Fresh fetch |
+| CINS Army | 15,000 | OK | 0.66s | Fresh fetch |
+| SGB (Turkiye) | 10,000 | OK | 5.77s | Fresh fetch |
+| Blocklist.de (apache) | 9,847 | OK | 0.80s | Fresh fetch |
+| Blocklist.de (ssh) | 4,188 | OK | 0.22s | Fresh fetch |
+| Blocklist.de (bots) | 3,725 | OK | 0.66s | Fresh fetch |
+| GreenSnow | 2,154 | OK | 0.58s | Fresh fetch |
+| Spamhaus DROP | 1,757 | OK | 0.51s | Fresh fetch |
+| Tor Exit Nodes | 1,275 | OK | 0.66s | Fresh fetch |
+| Blocklist.de (bruteforcelogin) | 1,175 | OK | 0.22s | Fresh fetch |
+| BinaryDefense | 828 | OK | 0.44s | Fresh fetch |
+| Emerging Threats | 577 | OK | 0.29s | Fresh fetch |
+| Blocklist.de (strongips) | 281 | OK | 0.21s | Fresh fetch |
+| Spamhaus DROPv6 | 90 | OK | 0.40s | Fresh fetch |
+| AbuseIPDB | 0 | SKIPPED | 0.00s | API credentials not configured; fetch skipped |
 | AlienVault OTX | 0 | SKIPPED | 0.00s | API credentials not configured; fetch skipped |
+
+## All sources healthy.
