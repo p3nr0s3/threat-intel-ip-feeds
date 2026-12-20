@@ -1,7 +1,7 @@
 # IPv6 Blacklist
-# Updated: 2026-12-20T18:25:41.209539+00:00
+# Updated: 2026-12-20T22:25:50.930170+00:00
 # IPs: 0 | CIDRs: 91
-# Duration: 8.4s
+# Duration: 9.69s
 # Sources: 17/19 OK
 #
 #
